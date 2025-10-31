@@ -1,0 +1,44 @@
+ /*  Background design */
+   body {
+      background: url("https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=1350&q=80")
+        no-repeat center center/cover;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      padding: 20px;
+    }
+    body::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.45);
+      z-index: 0;
+    }
+
+    .signup-card {
+      position: relative;
+      z-index: 1;
+      background: #f8a9a9;
+      border-radius: 12px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.35);
+      padding: 32px;
+      width: 100%;
+      max-width: 480px;
+    }
+
+    .signup-card h3 {
+       text-align:center; 
+       color:#007bff; 
+       margin-bottom:20px;
+       }
+    .btn-primary {
+       background:#007bff;
+        border:none; 
+      }
+    .alert { 
+      display:none; 
+      text-align:center;
+       margin-bottom:12px; 
+      }
